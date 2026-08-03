@@ -1,3 +1,10 @@
+# [1.1.0](https://github.com/samuel-viitra/langfuse-react-test/compare/v1.0.0...v1.1.0) (2026-08-03)
+
+
+### Features
+
+* implement LLM feedback submission UI with Langfuse integration ([b054cac](https://github.com/samuel-viitra/langfuse-react-test/commit/b054cac2857c50218b50fc3d322ca053f179a4d4))
+
 # 1.0.0 (2026-08-03)
 
 
