@@ -1,6 +1,6 @@
 {
   "name": "langfuse-llm-feedback",
-  "version": "1.0.0",
+  "version": "1.1.0-alpha.1",
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
@@ -23,17 +23,50 @@
         {
           "presetConfig": {
             "types": [
-              { "type": "feat", "section": "🚀 Funcionalidades" },
-              { "type": "fix", "section": "🐛 Correções" },
-              { "type": "perf", "section": "⚡ Performance" },
-              { "type": "revert", "section": "⏪ Reversões" },
-              { "type": "docs", "section": "📚 Documentação" },
-              { "type": "style", "section": "💎 Estilos" },
-              { "type": "refactor", "section": "♻️ Refatoração" },
-              { "type": "test", "section": "🧪 Testes" },
-              { "type": "build", "section": "📦 Build" },
-              { "type": "ci", "section": "👷 CI" },
-              { "type": "chore", "section": "🔧 Manutenção" }
+              {
+                "type": "feat",
+                "section": "🚀 Funcionalidades"
+              },
+              {
+                "type": "fix",
+                "section": "🐛 Correções"
+              },
+              {
+                "type": "perf",
+                "section": "⚡ Performance"
+              },
+              {
+                "type": "revert",
+                "section": "⏪ Reversões"
+              },
+              {
+                "type": "docs",
+                "section": "📚 Documentação"
+              },
+              {
+                "type": "style",
+                "section": "💎 Estilos"
+              },
+              {
+                "type": "refactor",
+                "section": "♻️ Refatoração"
+              },
+              {
+                "type": "test",
+                "section": "🧪 Testes"
+              },
+              {
+                "type": "build",
+                "section": "📦 Build"
+              },
+              {
+                "type": "ci",
+                "section": "👷 CI"
+              },
+              {
+                "type": "chore",
+                "section": "🔧 Manutenção"
+              }
             ]
           }
         }
@@ -43,17 +76,57 @@
         {
           "presetConfig": {
             "types": [
-              { "type": "feat", "section": "🚀 Funcionalidades" },
-              { "type": "fix", "section": "🐛 Correções" },
-              { "type": "perf", "section": "⚡ Performance" },
-              { "type": "revert", "section": "⏪ Reversões" },
-              { "type": "docs", "section": "📚 Documentação", "hidden": false },
-              { "type": "style", "section": "💎 Estilos", "hidden": false },
-              { "type": "refactor", "section": "♻️ Refatoração", "hidden": false },
-              { "type": "test", "section": "🧪 Testes", "hidden": false },
-              { "type": "build", "section": "📦 Build", "hidden": false },
-              { "type": "ci", "section": "👷 CI", "hidden": false },
-              { "type": "chore", "section": "🔧 Manutenção", "hidden": false }
+              {
+                "type": "feat",
+                "section": "🚀 Funcionalidades"
+              },
+              {
+                "type": "fix",
+                "section": "🐛 Correções"
+              },
+              {
+                "type": "perf",
+                "section": "⚡ Performance"
+              },
+              {
+                "type": "revert",
+                "section": "⏪ Reversões"
+              },
+              {
+                "type": "docs",
+                "section": "📚 Documentação",
+                "hidden": false
+              },
+              {
+                "type": "style",
+                "section": "💎 Estilos",
+                "hidden": false
+              },
+              {
+                "type": "refactor",
+                "section": "♻️ Refatoração",
+                "hidden": false
+              },
+              {
+                "type": "test",
+                "section": "🧪 Testes",
+                "hidden": false
+              },
+              {
+                "type": "build",
+                "section": "📦 Build",
+                "hidden": false
+              },
+              {
+                "type": "ci",
+                "section": "👷 CI",
+                "hidden": false
+              },
+              {
+                "type": "chore",
+                "section": "🔧 Manutenção",
+                "hidden": false
+              }
             ]
           }
         }

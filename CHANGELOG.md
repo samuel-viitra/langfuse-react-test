@@ -1,3 +1,11 @@
+# [1.1.0-alpha.1](https://github.com/samuel-viitra/langfuse-react-test/compare/v1.0.0...v1.1.0-alpha.1) (2026-08-03)
+
+
+### Features
+
+* configura semantic-release com pre-release alpha ([ba33625](https://github.com/samuel-viitra/langfuse-react-test/commit/ba33625a91a8c915e4d7cd67950a859eb43761f1))
+* implement LLM feedback submission UI with Langfuse integration ([b054cac](https://github.com/samuel-viitra/langfuse-react-test/commit/b054cac2857c50218b50fc3d322ca053f179a4d4))
+
 # 1.0.0 (2026-08-03)
 
 
