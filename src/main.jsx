@@ -77,7 +77,8 @@ function App() {
       setSelectedRating(null);
       setForm((current) => ({ ...current, comment: "" }));
     } catch (error) {
-      setStatus({ type: "error", message: error.message });
+      console.log(error);
+      setStatus({ type: "error", message: "Ocorreu um erro no servidor." });
     }
   };
 
