@@ -1,0 +1,7 @@
+# 1.0.0 (2026-08-03)
+
+
+### Bug Fixes
+
+* node action version updated ([905d5aa](https://github.com/samuel-viitra/langfuse-react-test/commit/905d5aa5d12c19f2844437f1921da1c47d9a5690))
+* node_modules folder removed within gitignore file ([15d682e](https://github.com/samuel-viitra/langfuse-react-test/commit/15d682e10440d07d705791a2fd16a2264a3cbc20))
