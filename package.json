@@ -11,11 +11,53 @@
   },
   "release": {
     "branches": [
-      "main"
+      "main",
+      {
+        "name": "develop",
+        "prerelease": "alpha"
+      }
     ],
     "plugins": [
-      "@semantic-release/commit-analyzer",
-      "@semantic-release/release-notes-generator",
+      [
+        "@semantic-release/commit-analyzer",
+        {
+          "presetConfig": {
+            "types": [
+              { "type": "feat", "section": "🚀 Funcionalidades" },
+              { "type": "fix", "section": "🐛 Correções" },
+              { "type": "perf", "section": "⚡ Performance" },
+              { "type": "revert", "section": "⏪ Reversões" },
+              { "type": "docs", "section": "📚 Documentação" },
+              { "type": "style", "section": "💎 Estilos" },
+              { "type": "refactor", "section": "♻️ Refatoração" },
+              { "type": "test", "section": "🧪 Testes" },
+              { "type": "build", "section": "📦 Build" },
+              { "type": "ci", "section": "👷 CI" },
+              { "type": "chore", "section": "🔧 Manutenção" }
+            ]
+          }
+        }
+      ],
+      [
+        "@semantic-release/release-notes-generator",
+        {
+          "presetConfig": {
+            "types": [
+              { "type": "feat", "section": "🚀 Funcionalidades" },
+              { "type": "fix", "section": "🐛 Correções" },
+              { "type": "perf", "section": "⚡ Performance" },
+              { "type": "revert", "section": "⏪ Reversões" },
+              { "type": "docs", "section": "📚 Documentação", "hidden": false },
+              { "type": "style", "section": "💎 Estilos", "hidden": false },
+              { "type": "refactor", "section": "♻️ Refatoração", "hidden": false },
+              { "type": "test", "section": "🧪 Testes", "hidden": false },
+              { "type": "build", "section": "📦 Build", "hidden": false },
+              { "type": "ci", "section": "👷 CI", "hidden": false },
+              { "type": "chore", "section": "🔧 Manutenção", "hidden": false }
+            ]
+          }
+        }
+      ],
       [
         "@semantic-release/changelog",
         {
